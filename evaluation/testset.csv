@@ -1,0 +1,43 @@
+question,ground_truth,type
+Christopher Nolan이 감독하고 Leonardo DiCaprio가 출연한 영화는 무엇인가?,Inception,relationship
+Interstellar의 주요 소재는 무엇인가?,"wormhole, black hole, space mission, family",fact
+Christian Bale이 출연한 Nolan 영화 두 편은 무엇인가?,"The Prestige와 The Dark Knight",relationship
+Leonardo DiCaprio가 출연했지만 Christopher Nolan이 감독하지 않은 영화는 무엇인가?,Django Unchained,multi-hop
+Warner Bros 제작사와 연결된 Nolan 영화는 무엇인가?,"Inception, The Prestige, The Dark Knight",relationship
+Memento는 어떤 기억 문제를 다루는가?,short-term memory loss,fact
+Tarantino 영화 중 서부극 장르에 가까운 작품은 무엇인가?,Django Unchained,fact
+Pulp Fiction의 서사 특징은 무엇인가?,nonlinear crime stories,fact
+Star Wars에서 Luke가 싸우는 조직은 무엇인가?,Galactic Empire,relationship
+The Empire Strikes Back에서 Luke를 훈련시키는 인물은 누구인가?,Yoda,fact
+The Lord of the Rings 삼부작의 감독은 누구인가?,Peter Jackson,fact
+Elijah Wood가 출연한 판타지 삼부작은 무엇인가?,The Lord of the Rings trilogy,relationship
+Brad Pitt가 출연한 David Fincher 영화는 무엇인가?,"Fight Club과 Se7en",relationship
+The Social Network는 어떤 회사를 다루는가?,Facebook,fact
+Marvel Studios 영화 중 Thanos가 중요한 악역인 작품은 무엇인가?,"Avengers: Infinity War와 Avengers: Endgame",relationship
+Scarlett Johansson이 출연한 Marvel 영화 두 편 이상은 무엇인가?,"The Avengers, Avengers: Endgame",relationship
+Top Gun: Maverick의 감독은 누구인가?,Joseph Kosinski,fact
+Top Gun과 Top Gun: Maverick을 연결하는 배우는 누구인가?,Tom Cruise,relationship
+Joker의 배경 도시는 어디인가?,Gotham,fact
+Morgan Freeman이 출연한 범죄/드라마 영화 두 편은 무엇인가?,"Se7en과 The Shawshank Redemption",relationship
+Forrest Gump와 Toy Story를 연결하는 배우는 누구인가?,Tom Hanks,relationship
+Andrew Stanton이 감독한 Pixar 영화는 무엇인가?,"WALL-E와 Finding Nemo",relationship
+Pixar 제작사에 속한 영화 세 편은 무엇인가?,"WALL-E, Finding Nemo, Toy Story",relationship
+MMR 검색은 어떤 문제를 줄이기 위해 사용하는가?,중복 문서 검색 문제,concept
+Dense retrieval이 잘 처리하는 질문 유형은 무엇인가?,의미 기반 질문,concept
+Sparse retrieval이 유리한 질문 유형은 무엇인가?,정확한 고유명사나 키워드 질문,concept
+Hybrid retrieval은 어떤 두 검색 방식을 결합하는가?,Dense vector retrieval과 BM25 sparse retrieval,concept
+Ragas의 Faithfulness는 무엇을 측정하는가?,답변이 검색 컨텍스트에 충실한지 측정한다,concept
+Graph RAG가 Vector RAG보다 유리한 질문 유형은 무엇인가?,관계 추적 다단계 추론 집계 질문,concept
+Warner Bros 영화 중 Gotham과 관련된 작품은 무엇인가?,"The Dark Knight와 Joker",multi-hop
+Robert Downey Jr.와 Chris Evans가 함께 출연한 영화는 무엇인가?,"The Avengers, Avengers: Infinity War, Avengers: Endgame",relationship
+New Line Cinema와 연결된 판타지 또는 범죄 영화는 무엇인가?,"The Lord of the Rings trilogy와 Se7en",relationship
+Parasite의 감독은 누구인가?,Bong Joon Ho,relationship
+Oldboy의 감독은 누구인가?,Park Chan-wook,relationship
+Train to Busan은 어느 나라 영화인가?,South Korean film,fact
+The Handmaiden을 감독한 인물은 누구인가?,Park Chan-wook,relationship
+Memories of Murder와 Parasite를 연결하는 감독은 누구인가?,Bong Joon Ho,multi-hop
+Decision to Leave는 어떤 감독의 영화인가?,Park Chan-wook,relationship
+The Wailing은 한국 영화 데이터셋에서 어떤 유형의 질문에 적합한가?,관계 추적과 의미 기반 검색 질문,concept
+A Taxi Driver의 데이터는 어떤 검색 방식에서 고유명사 질의로 활용될 수 있는가?,Sparse 또는 Hybrid retrieval,concept
+한국 영화와 해외 영화를 함께 넣은 이유는 무엇인가?,Graph RAG에서 국가 그룹 감독 배우 관계를 비교하기 위해서이다,concept
+Oldboy와 The Handmaiden을 같은 감독 관계로 찾는 질문에는 어떤 RAG가 유리한가?,Graph RAG,concept

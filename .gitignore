@@ -1,0 +1,13 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.langchain/
+artifacts/chroma/
+artifacts/faiss/
+artifacts/neo4j/
+artifacts/*.tmp
+*.log
+deliveries/*
